@@ -1,0 +1,180 @@
+/* Reset e Bases */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #111;
+    color: #fff;
+    padding: 1.2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: #e63946;
+}
+
+/* Hero de Tendências */
+.trends-hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&auto=format&fit=crop') center/cover;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 1rem;
+}
+
+.tag {
+    background-color: #e63946;
+    color: #fff;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin: 0.8rem 0 0.5rem 0;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+/* Container de Conteúdo */
+.container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+/* Grade de Tendências */
+.trends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.trend-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trend-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.trend-img {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    padding: 1rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.bg-streetwear {
+    background-image: url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop');
+}
+
+.bg-utility {
+    background-image: url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&auto=format&fit=crop');
+}
+
+.bg-minimal {
+    background-image: url('https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&auto=format&fit=crop');
+}
+
+.badge {
+    background-color: #111;
+    color: #fff;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 3px;
+}
+
+.trend-info {
+    padding: 1.5rem;
+}
+
+.trend-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.trend-info p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+}
+
+.btn-explore {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.btn-explore:hover {
+    color: #111;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #111;
+    color: #888;
+    margin-top: 4rem;
+    font-size: 0.85rem;
+}
